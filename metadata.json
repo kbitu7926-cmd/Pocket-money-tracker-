@@ -1,0 +1,6 @@
+{
+  "name": "MoneyWise – Pocket Money and Savings Tracker",
+  "description": "A responsive student-friendly personal finance dashboard for tracking pocket money, expenses, category spending, and savings goals in Indian Rupees using browser LocalStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
